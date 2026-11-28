@@ -1,0 +1,11 @@
+LABELS
+LOOP = 0
+BLACK = 4
+WHITE = 8
+DRAW = 10
+ROW = 18
+
+VARIABLES
+color = 16
+addr = 17
+count = 18
